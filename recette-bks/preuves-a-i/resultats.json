@@ -1,0 +1,440 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "at": "2026-12-17T17:40:58.667Z",
+  "results": [
+    {
+      "id": "A",
+      "label": "Premier écran 1440px : bandeau, recherche, produits réels prix HT + bouton",
+      "ok": true,
+      "proof": "{\"cards\":5,\"priced\":5,\"add\":5,\"band\":true}",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "A",
+      "label": "Recherche « CFRPE435 » → 1er résultat exact puis ajout (1440px)",
+      "ok": true,
+      "proof": "URL /catalogue?q=CFRPE435&photos=0 ; panier {\"6bfb13ce-ddb9-5874-a441-fcfef8bc41ca\":1} ; panneau « 1 × ajouté au panierFour à pizza électrique 4 pizzas 35 cmContinuer mes achatsVoir le panier (1) »",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "A",
+      "label": "Panneau après ajout fermé au clavier (1440px)",
+      "ok": true,
+      "proof": "Échap",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "A",
+      "label": "Mesure : search puis add_to_cart sans donnée personnelle",
+      "ok": true,
+      "proof": "[\"search:CFRPE435\",\"add_to_cart:CFRPE435\"]",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "A",
+      "label": "Aucune erreur JavaScript (1440px)",
+      "ok": true,
+      "proof": "aucune",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "A",
+      "label": "Premier écran 390px : bandeau, recherche, produits réels prix HT + bouton",
+      "ok": true,
+      "proof": "{\"cards\":2,\"priced\":2,\"add\":2,\"band\":true}",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "A",
+      "label": "Recherche « CFRPE435 » → 1er résultat exact puis ajout (390px)",
+      "ok": true,
+      "proof": "URL /catalogue?q=CFRPE435&photos=0 ; panier {\"6bfb13ce-ddb9-5874-a441-fcfef8bc41ca\":1} ; panneau « 1 × ajouté au panierFour à pizza électrique 4 pizzas 35 cmContinuer mes achatsVoir le panier (1) »",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "A",
+      "label": "Panneau après ajout fermé au clavier (390px)",
+      "ok": true,
+      "proof": "Échap",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "A",
+      "label": "Mesure : search puis add_to_cart sans donnée personnelle",
+      "ok": true,
+      "proof": "[\"search:CFRPE435\",\"add_to_cart:CFRPE435\"]",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "A",
+      "label": "Aucune erreur JavaScript (390px)",
+      "ok": true,
+      "proof": "aucune",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "B",
+      "label": "Ordre métier Restaurant → Pizzeria → Fast-food (puces et cartes accueil)",
+      "ok": true,
+      "proof": "Restaurant → Pizzeria → Fast-food / Restaurant → Pizzeria → Fast-food",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "B",
+      "label": "Entrée /metier/restaurant ouvre des produits réels",
+      "ok": true,
+      "proof": "15 cartes : Fourneau gaz 2 feux avec soubassement 40 ; Fourneau gaz 2 feux avec soubassement HP 40 ; Fourneau gaz 4 feux avec soubassement 80 ; Fourneau gaz 4 feux avec soubassement HP 80",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "B",
+      "label": "Entrée /metier/pizzeria ouvre des produits réels",
+      "ok": true,
+      "proof": "12 cartes : Four à pizza 2 chambres ; Four à pizza 2 chambres 400 2 x 400°C 400°C 35 cm 35 cm x 2 2 thermostats réglables haut et bas par chambre 2 thermostats réglables haut et bas 35 cm x 2 RkJQdW ; Four à pizza 400 ; Four à pizza Double système de chaleur supérieur et inférieur. Cette technologie permet à la pizza de conserver tout son fondant et de garantir une cuisson opti",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "B",
+      "label": "Entrée /metier/fast-food ouvre des produits réels",
+      "ok": true,
+      "proof": "14 cartes : Friteuse électrique 2 x 4 litres FRITEUSE À POSER ; Friteuse électrique à poser 13 litres 40 ; Friteuse électrique à poser 2 x 13 litres 80 Paniers Dimensions (LxPxH mm) Poids (Kg) EAN Réf. Prix Panier pour friteuses C7FE13 215 x 300 x 120 0.7 Petit panie ; Friteuse électrique à poser avec vanne de vidange 16 litres 66 Huile Résistance Zone froide Huile Résistance Zone froide GAZ 8 L 50-190 ROBINET DE VIDANGE 18 Kg",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "B",
+      "label": "Cartes four : 2 critères différenciants issus des données source",
+      "ok": true,
+      "proof": "[{\"t\":\"Four à pizza 2 chambres\",\"s\":[\"Puissance2 700 W · électrique 230 V\",\"EncombrementL 550 x P 430 x H 379 mm\"]},{\"t\":\"Four à pizza 2 chambres 400 2 x 400°C 400°C 35 cm 35 cm x 2 2 thermostats réglables haut et bas par chambre 2 thermostats réglables haut et bas 35 cm x 2 RkJQdW\",\"s\":[\"Puissance3 400 W · électrique 230 V\",\"EncombrementL 575 x P 536 x H 488 mm\"]},{\"t\":\"Four à pizza 400\",\"s\":[\"Puissance2 000 W · électrique 230 V\",\"EncombrementL 575 x P 536 x H 274 mm\"]}]",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "B",
+      "label": "Retour de fiche : mêmes filtres (URL) et position conservée",
+      "ok": true,
+      "proof": "avant http://127.0.0.1:4173/catalogue?categorie=Four+a+pizza+electrique&photos=0&metier=pizzeria y=1556 ; après http://127.0.0.1:4173/catalogue?categorie=Four+a+pizza+electrique&photos=0&metier=pizzeria y=1556",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "B",
+      "label": "Deux fours comparés (fiches distinctes, prix remisés)",
+      "ok": true,
+      "proof": "1) Four à pizza électrique 2 x 6 pizzas 32 cm 32 cm x 12 32 cm x 6 — 2 159,20 € | 2) Four à pizza électrique 1 chambre 35 cm — 479,20 €",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "B",
+      "label": "Lien métier → famille porte le contexte",
+      "ok": true,
+      "proof": "/catalogue?categorie=Four%20a%20pizza%20electrique&metier=pizzeria",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "D",
+      "label": "Inscription depuis le panier : lien de confirmation émis vers le domaine du site",
+      "ok": true,
+      "proof": "http://127.0.0.1:4173/chr/index.html#access_token=…&refresh_token=…&expires_in=3600&type=signup ; message : Demande d’inscription prise en compte. Si votre adresse est admissible, un lien de confirmation vous est envoyé. Vérifie",
+      "kind": "simulé (GoTrue local) — envoi réel non vérifiable ici"
+    },
+    {
+      "id": "D",
+      "label": "Confirmation : retour sur l’adresse stable, connecté, sélection retrouvée (même appareil)",
+      "ok": true,
+      "proof": "atterrissage /compte ; panier avant 2 réf. / après 2 réf.",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "D",
+      "label": "Lien ouvert depuis une session neuve : compte ouvert sur le domaine du site",
+      "ok": true,
+      "proof": "/compte — « Mon espacerecette-d@example.invalidCréer un projetContinuer mes achats0Commandes0Projets e »",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "C",
+      "label": "Fast-food : 3 × CFE42239 — total panier = récapitulatif = instantané serveur",
+      "ok": true,
+      "proof": "attendu 717,60 € ; panier « Total HT remisé717,60 € » ; récap « Total HT remisé717,60 € » ; serveur 717,60 €",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "C",
+      "label": "Remise lisible dans le panier (prix catalogue, −20 %, total remisé)",
+      "ok": true,
+      "proof": "Récapitulatif1 référence, 3 articlesPrix catalogue fournisseur HT897,00 €Remise Casselin −20 %−179,40 €Total HT remisé717,60 €Hors TVA et hors livraison. Les frais de livraison et la TVA sont ajoutés ",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "C",
+      "label": "Confirmation honnête : référence, prochaine étape, aucun débit annoncé",
+      "ok": true,
+      "proof": "Référence F3E8F069 — BKS CHR a bien reçu votre commande. Prochaine étape : la confirmation écrite avec les frais de livraison et la disponibilité, dans votre espace. Vous réglez ensuite en ligne depuis cette confirmation",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "C",
+      "label": "Accusés client + admin déclenchés une seule fois",
+      "ok": true,
+      "proof": "customer_selection_received→client, admin_new_selection→admins",
+      "kind": "simulé (file d’e-mails locale) — remise Resend non vérifiable ici"
+    },
+    {
+      "id": "C",
+      "label": "Mesure : begin_checkout puis generate_lead (order_request) sans PII",
+      "ok": true,
+      "proof": "begin_checkout → generate_lead",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "C",
+      "label": "Livraison renseignée transmise avec la commande",
+      "ok": true,
+      "proof": "Commande à confirmer — livraison : 1 rue de la Recette, 13001 Marseille, France",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "E",
+      "label": "Retour arrière après envoi : panier vidé, aucune seconde commande",
+      "ok": true,
+      "proof": "commandes 1 → 1 ; page « Votre panierVérifiez les références de votre panier avant de commander.Retour au »",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "E",
+      "label": "Écran de règlement : montant serveur (solde TTC) et bouton unique",
+      "ok": true,
+      "proof": "Payer 3 058,08 € par carte",
+      "kind": "simulé (disponibilité Stripe forcée localement)"
+    },
+    {
+      "id": "E",
+      "label": "Annulation : retour sur l’adresse stable, message utile, commande toujours due, reprise possible",
+      "ok": true,
+      "proof": "/paiement/00000000-0000-4000-8000-00000000e001?retour=annulation — « Retour à mes commandesCommande et règlementCMD-RECETTE-001Devis officiel DEV-RECETTE-001En attente de règlementLe parcours de paiement a été »",
+      "kind": "simulé (retour Stripe reproduit)"
+    },
+    {
+      "id": "E",
+      "label": "Retour « succès » sans confirmation serveur : pas de faux succès",
+      "ok": true,
+      "proof": "Retour à mes commandesCommande et règlementCMD-RECETTE-001Devis officiel DEV-RECETTE-001En attente de règlementLe retour Stripe est reçu. Nous attendons la conf",
+      "kind": "simulé"
+    },
+    {
+      "id": "E",
+      "label": "Échec : statut « Paiement non confirmé », aucune commande créée en double",
+      "ok": true,
+      "proof": "Retour à mes commandesCommande et règlementCMD-RECETTE-001Devis officiel DEV-RECETTE-001Paiement non confirméRécapitulatifÉquipements HT2 398,40 €Livraison HT150,00 €TVA509,68 €Total TTC3 058,08 €Mont ; commandes : 1",
+      "kind": "simulé (statut webhook forcé)"
+    },
+    {
+      "id": "E",
+      "label": "Succès seulement après confirmation serveur ; plus de bouton de paiement",
+      "ok": true,
+      "proof": "sessions Stripe demandées : 1",
+      "kind": "simulé (confirmation serveur forcée)"
+    },
+    {
+      "id": "F",
+      "label": "Sélecteur : Maroc, Afrique de l’Ouest, Europe, Ailleurs ; métiers Restaurant → Pizzeria → Fast-food",
+      "ok": true,
+      "proof": "Maroc, Afrique de l’Ouest, Europe (France incluse), Ailleurs / Restaurant, Pizzeria, Fast-food, Boulangerie-pâtisserie, Bar et café, Hôtel, Autre métier",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "F",
+      "label": "Sélection du panier reprise sans ressaisie",
+      "ok": true,
+      "proof": "Sélection reprise de mon panier : / 1 × Friteuse électrique 8 litres avec soubassement 33 — Réf. C6FE833S",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "F",
+      "label": "Projet Dakar (Afrique de l’Ouest) reçu avec pays, ville, métier et références",
+      "ok": true,
+      "proof": "Métier : Restaurant | Zone géographique : Afrique de l’Ouest | Pays de destination : Sénégal | Ville : Dakar | 1 × Four à pizza électrique 4 pizzas 35 cm — Réf. CFRPE435 — note : Hors France, le transport, les droits et taxes d’importation doivent être chiffrés : BKS CHR étudie votre doss",
+      "kind": "réel côté formulaire ; réception admin simulée (API locale)"
+    },
+    {
+      "id": "F",
+      "label": "Projet Casablanca (Maroc) reçu avec pays, ville, métier et références",
+      "ok": true,
+      "proof": "Métier : Pizzeria | Zone géographique : Maroc | Pays de destination : Maroc | Ville : Casablanca | 1 × Four à pizza électrique 4 pizzas 35 cm — Réf. CFRPE435 — note : Hors France, le transport, les droits et taxes d’importation doivent être chiffrés : BKS CHR étudie votre doss",
+      "kind": "réel côté formulaire ; réception admin simulée (API locale)"
+    },
+    {
+      "id": "F",
+      "label": "Projet Bruxelles (Europe (France incluse)) reçu avec pays, ville, métier et références",
+      "ok": true,
+      "proof": "Métier : Fast-food | Zone géographique : Europe (France incluse) | Pays de destination : Belgique | Ville : Bruxelles | 1 × Four à pizza électrique 4 pizzas 35 cm — Réf. CFRPE435 — note : Hors France, le transport, les droits et taxes d’importation doivent être chiffrés : BKS CHR étudie votre doss",
+      "kind": "réel côté formulaire ; réception admin simulée (API locale)"
+    },
+    {
+      "id": "F",
+      "label": "Projet Montréal (Ailleurs) reçu avec pays, ville, métier et références",
+      "ok": true,
+      "proof": "Métier : Hôtel | Zone géographique : Ailleurs | Pays de destination : Canada | Ville : Montréal | 1 × Four à pizza électrique 4 pizzas 35 cm — Réf. CFRPE435 — note : Hors France, le transport, les droits et taxes d’importation doivent être chiffrés : BKS CHR étudie votre doss",
+      "kind": "réel côté formulaire ; réception admin simulée (API locale)"
+    },
+    {
+      "id": "F",
+      "label": "Offre de prise de mesures absente",
+      "ok": true,
+      "proof": "texte de page contrôlé",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "F",
+      "label": "Les demandes apparaissent dans l’espace client",
+      "ok": true,
+      "proof": "5 demandes listées",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "G",
+      "label": "Référence sans prix : « Prix sur devis », aucun achat à 0 €, aucune Offer chiffrée en JSON-LD",
+      "ok": true,
+      "proof": "Prix sur devisPrix sur devis : ajoutez cette référence au panier, BKS CHR vous confirme le prix, la disponibilité et la livraison par écrit.",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "G",
+      "label": "Futur fournisseur : son prix propre (450,00 € HT), ni badge −20 % ni économie",
+      "ok": true,
+      "proof": "450,00 €",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "G",
+      "label": "Ancien devis : montant conservé (test SQL isolé)",
+      "ok": true,
+      "proof": "tests/sql/bks_casselin20_isolated.sql — « PASS apply » : le devis émis garde 123456 → montant inchangé après application et rollback",
+      "kind": "réel (PostgreSQL local, schéma synthétique)"
+    },
+    {
+      "id": "H",
+      "label": "Réponse HTTP directe : 200, titre, H1, canonique, JSON-LD Product/Offer = prix affiché",
+      "ok": true,
+      "proof": "HTTP 200 ; Four à pizza électrique 4 pizzas 35 cm — Réf. CFRPE435 | BKS CHR ; prix JSON-LD 1199.20 ; robots noindex,nofollow ; x-robots-tag noindex, nofollow",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "H",
+      "label": "Mobile : bon produit, offre (prix barré qualifié, économie €) et chemin d’achat",
+      "ok": true,
+      "proof": "{\"inView\":false,\"bar\":true,\"offer\":\"Accueil/Catalogue/Four à pizza électrique/Four à pizza électrique 4 pizzas 35 cmFour à pizza électriqueFour à pizza électrique 4 pizzas 35 cmRéf. CFRPE435DimensionsL 1 000 x P 955 x H 415 mmCapacité4 pizzas Ø 35 cmPuissance6 000 W / 400 VDimensions de la chambre720 x 720 x 140 mm−20 %Offre Casselin : −20 % sur tout le catalogue, déjà appliquée1 199,20 €HTPrix catalogue fournisseur 1 499,00 € HTVous économisez 299,80 € HTPrix unitaire HT. TVA (20 % en France) et frais de livraison confirmés avant tout règlement.Ajouter au panierDimensions personnaliséesUne dimension hors gamme reste une demande sur mesure, soumise à confirmation. Aucun produit ni prix fictif n’est créé.Largeur (mm)Profondeur (mm)Hauteur (mm)Préparer cette demandeVoir mon panier (0 article)Poser une questionAjouter aux favorisDevis sur mesure pour les projetsConditions de commande vérifiéesSuivi dans votre espace professionnelCaractéristiquesRéférenceCFRPE435FamilleFour à pizza électriqueDimensionsL 1 000 x P 955 x H 415 mmCapacité4 pizzas Ø 35 cmPuissance6 000 W / 400 VDimensions de la chambre720 x 720 x 140 mmPoids77 KgPoids77 kgDisponibilitéMatériel commandé auprès du fabricant : disponibilité et délai confirmés par BKS CHR avant règlementAcier inoxydableTempératures voûte et sole indépendantesSole en pierre réfractaireIsolation en laine de roche évaporéeÉclairage intérieurMinuteurTempérature de 45°C à 450°CDonnées issues du catalogue fabricant 2026. La fiche technique détaillée est transmise sur demande ou avec votre devis.Livraison et conditionsLivraison — Frais et délai calculés selon le lieu de livraison et le volume, confirmés par écrit avant tout règlement.Prix — Prix HT, vente réservée aux professionnels. TVA appliquée selon la destination.Règlement — Aucun débit avant confirmation de votre commande par BKS CHR.International — Maroc, Afrique de l’Ouest, Europe : transport et taxes chiffrés sur devis.Conditions générales de venteAvant de valider cette référenceL’emplacement : largeur, profondeur et hauteur utilesLes accès : portes, couloirs, escaliersLes raccordements : eau, évacuation, gaz, puissance électriqueVérifiez les dimensions de votre emplacement et les contraintes de raccordement. Pour un équipement complexe, décrivez votre besoin à BKS CHR.Décrire mon projetContinuer dans la familleFour à pizza électrique1 199,20 €HT−299,80 €Ajouter\"}",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "H",
+      "label": "Ajout depuis la fiche puis panier",
+      "ok": true,
+      "proof": "/panier",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "H",
+      "label": "Mesure view_item sur la fiche",
+      "ok": true,
+      "proof": "dataLayer",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "I",
+      "label": "Statut admin « contacted » → client voit « Prise en charge » ; notification request_contacted vers le client",
+      "ok": true,
+      "proof": "pastille « Prise en charge »",
+      "kind": "simulé : action admin et e-mail forcés dans la doublure ; écran client réel"
+    },
+    {
+      "id": "X",
+      "label": "Aucun débordement horizontal à 320 px",
+      "ok": true,
+      "proof": "6 pages contrôlées",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "X",
+      "label": "Clavier : lien d’évitement, bandeau, recherche atteints au Tab avec focus visible",
+      "ok": true,
+      "proof": "Aller au contenu [focus visible] → Casselin −20 % sur tout le catalogue Cas [focus visible] → A [focus visible] → Catalogue [focus visible] → Projet professionnel [focus visible] → Financement [focus visible] → Notre réseau [focus visible] → Notre approche [focus visible] → Mon espace professionnel [focus visible] → Mon panier [focus visible] → Accueil [focus visible] → Rechercher un équipement ou une référenc [focus visible] → Trier les produits [focus visible] → Photos des produits [focus visible] (page catalogue : la recherche d’en-tête laisse place à la recherche du catalogue)",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "X",
+      "label": "Pop-up : après 3 familles, fermeture Échap, 1 fois par session, jamais sur le panier",
+      "ok": true,
+      "proof": "affiché true, fermé true, réaffiché false, sur panier false",
+      "kind": "réel (navigateur local, données simulées)"
+    },
+    {
+      "id": "X",
+      "label": "Vitesse et stabilité (serveur de dev local, indicatif)",
+      "ok": true,
+      "proof": "{\"catalogue\":357,\"catalogue_cls\":0.003,\"fiche\":194,\"fiche_cls\":0}",
+      "kind": "indicatif — à remesurer sur la préproduction"
+    }
+  ],
+  "mails": [
+    {
+      "kind": "auth_confirm",
+      "to": "recette-d@example.invalid"
+    },
+    {
+      "kind": "customer_selection_received",
+      "to": "recette-d@example.invalid",
+      "reference": "f3e8f069-59e7-461d-bb1a-16c132b5e074",
+      "amount_minor": 71760
+    },
+    {
+      "kind": "admin_new_selection",
+      "to": "admins",
+      "reference": "f3e8f069-59e7-461d-bb1a-16c132b5e074",
+      "amount_minor": 71760
+    },
+    {
+      "kind": "customer_request_received",
+      "to": "recette-d@example.invalid",
+      "reference": "ba1dfbb5-10ce-4f17-becf-be8115c089a9"
+    },
+    {
+      "kind": "admin_new_request",
+      "to": "admins",
+      "reference": "ba1dfbb5-10ce-4f17-becf-be8115c089a9"
+    },
+    {
+      "kind": "customer_request_received",
+      "to": "recette-d@example.invalid",
+      "reference": "95e1cee7-a1fa-4dab-a533-29b758a63cc2"
+    },
+    {
+      "kind": "admin_new_request",
+      "to": "admins",
+      "reference": "95e1cee7-a1fa-4dab-a533-29b758a63cc2"
+    },
+    {
+      "kind": "customer_request_received",
+      "to": "recette-d@example.invalid",
+      "reference": "47f6d6bc-c75e-40e4-b25c-456a2e23aea8"
+    },
+    {
+      "kind": "admin_new_request",
+      "to": "admins",
+      "reference": "47f6d6bc-c75e-40e4-b25c-456a2e23aea8"
+    },
+    {
+      "kind": "customer_request_received",
+      "to": "recette-d@example.invalid",
+      "reference": "41971d8e-6892-4fc0-84be-1b81a2b1f5f0"
+    },
+    {
+      "kind": "admin_new_request",
+      "to": "admins",
+      "reference": "41971d8e-6892-4fc0-84be-1b81a2b1f5f0"
+    },
+    {
+      "kind": "request_contacted",
+      "to": "recette-d@example.invalid",
+      "reference": "ba1dfbb5-10ce-4f17-becf-be8115c089a9"
+    }
+  ]
+}

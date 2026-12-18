@@ -180,3 +180,32 @@ node tests/bks-recette-a-i.cjs test-output/recette http://127.0.0.1:4173
 node tests/bks-capture-key-screens.cjs test-output/apres casselin20 http://127.0.0.1:4173 path
 createdb bks_c20 && psql -d bks_c20 -f tests/sql/bks_casselin20_isolated.sql
 ```
+
+## Addendum 18/12/2026 — Livraison offerte dès 1 500 € HT et TVA 20 %
+
+**Règle partagée** : `public/chr/src/commerce.js` (`FREE_SHIPPING_MINOR = 150000`, `VAT_FR_BPS = 2000`, `orderTotals`).
+- Seuil sur le total HT remisé, inclusif (1 500,00 € HT = offert ; 1 499,99 € HT = frais à confirmer).
+- Zone offerte : France métropolitaine continentale. Corse (20…), outre-mer (97…, 98…) et l'étranger gardent une livraison chiffrée.
+- TVA 20 % calculée ligne par ligne, arrondie au centime comme le serveur. Hors de France : « TVA selon destination », aucun total TTC annoncé.
+- Une référence sans prix empêche tout total TTC.
+
+**Où la règle apparaît**
+- Bandeau (version longue), fiche produit, bloc « Livraison et conditions », description SEO.
+- Panier : ligne Livraison (Offerte / À confirmer), barre « Plus que X € HT », TVA 20 %, Total TTC (France métropolitaine).
+- Récapitulatif de commande : recalcul en direct selon le code postal et le pays ; mention transmise avec la commande (« Livraison offerte … — TVA 20 % France » ou « Livraison à chiffrer — TVA selon destination »).
+- Écran de paiement : livraison à 0 affichée « Offerte ».
+
+**Montant payé par Stripe** : `bks_stripe_checkout` débite le solde TTC de la commande, issue du devis officiel émis dans l'admin. Le point de contrôle est donc le formulaire d'émission (`public/aximus/espace/src/central-quote-document.js`) :
+- TVA 20 % préremplie seulement si la commande porte la mention France ; export et anciennes demandes : choix manuel, comme avant.
+- Rappel du seuil avec le montant HT.
+- Frais > 0 au-dessus de 1 500 € HT refusés sans confirmation explicite « adresse hors France métropolitaine ».
+- Aucune migration ni donnée de production modifiée.
+
+**Preuves (navigateur local, données simulées)**
+- `src/test/bks-delivery-vat.test.ts` : 8/8.
+- `tests/bks-quote-issue-delivery.browser.cjs` : 10/10.
+- Recette A–I + scénario L (seuil, Paris, Corse, Sénégal, 390 et 1440 px) : 68/68.
+- p0 recipe PASS (aucune erreur CSP), routage de production PASS, vitest 143/143, tsc 0.
+- Seul échec : test financement n° 12, déjà présent sur la base de départ.
+
+**Reste à confirmer par Ahmed** : tarif de livraison sous 1 500 € HT et pour Corse/outre-mer/export (aucune grille n'existe) ; régime TVA export et intracommunautaire (autoliquidation avec numéro de TVA) à valider par l'expert-comptable.

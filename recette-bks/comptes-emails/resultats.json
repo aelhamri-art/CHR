@@ -1,0 +1,163 @@
+[
+  {
+    "id": "R1-mobile",
+    "label": "Serveur BKS non configuré : repli automatique sur l’e-mail Supabase",
+    "ok": true,
+    "proof": "réponse /api/bks/account 503, e-mail Supabase simulé émis",
+    "kind": "réel (route serveur réelle, Supabase simulé)"
+  },
+  {
+    "id": "S1-mobile",
+    "label": "Inscription : e-mail de confirmation BKS émis, pas d’e-mail Supabase",
+    "ok": true,
+    "proof": "lien http://127.0.0.1:4173/chr/index.html#token_hash=…&type=signup",
+    "kind": "simulé (contrat serveur), navigateur réel"
+  },
+  {
+    "id": "S2-mobile",
+    "label": "Renvoi du lien depuis la connexion passe par BKS",
+    "ok": true,
+    "proof": "1 demande de renvoi",
+    "kind": "simulé (contrat serveur), navigateur réel"
+  },
+  {
+    "id": "S3-mobile",
+    "label": "Lien de confirmation ouvert dans une session neuve : compte confirmé et connecté",
+    "ok": true,
+    "proof": "URL finale /compte, confirmé=true",
+    "kind": "simulé (Supabase), navigateur réel"
+  },
+  {
+    "id": "S4-mobile",
+    "label": "Lien déjà utilisé : retour à la connexion, aucune session",
+    "ok": true,
+    "proof": "URL /connexion",
+    "kind": "simulé (Supabase), navigateur réel"
+  },
+  {
+    "id": "E-mobile-a",
+    "label": "Aucune erreur JavaScript (inscription et confirmation)",
+    "ok": true,
+    "proof": "aucune",
+    "kind": "réel"
+  },
+  {
+    "id": "P1-mobile",
+    "label": "Mot de passe oublié : e-mail BKS émis, pas d’e-mail Supabase",
+    "ok": true,
+    "proof": "lien de type recovery",
+    "kind": "simulé (contrat serveur), navigateur réel"
+  },
+  {
+    "id": "P2-mobile",
+    "label": "Lien de réinitialisation : écran « Nouveau mot de passe », mot de passe changé",
+    "ok": true,
+    "proof": "mot de passe changé",
+    "kind": "simulé (Supabase), navigateur réel"
+  },
+  {
+    "id": "P3-mobile",
+    "label": "Connexion avec le nouveau mot de passe",
+    "ok": true,
+    "proof": "URL /compte",
+    "kind": "simulé (Supabase), navigateur réel"
+  },
+  {
+    "id": "E-mobile-b",
+    "label": "Aucune erreur JavaScript (récupération)",
+    "ok": true,
+    "proof": "aucune",
+    "kind": "réel"
+  },
+  {
+    "id": "X1-mobile",
+    "label": "Adresse déjà inscrite : pas de second compte, e-mail « vous avez déjà un compte »",
+    "ok": true,
+    "proof": "comptes 1→1",
+    "kind": "simulé (contrat serveur), navigateur réel"
+  },
+  {
+    "id": "R1-desktop",
+    "label": "Serveur BKS non configuré : repli automatique sur l’e-mail Supabase",
+    "ok": true,
+    "proof": "réponse /api/bks/account 503, e-mail Supabase simulé émis",
+    "kind": "réel (route serveur réelle, Supabase simulé)"
+  },
+  {
+    "id": "S1-desktop",
+    "label": "Inscription : e-mail de confirmation BKS émis, pas d’e-mail Supabase",
+    "ok": true,
+    "proof": "lien http://127.0.0.1:4173/chr/index.html#token_hash=…&type=signup",
+    "kind": "simulé (contrat serveur), navigateur réel"
+  },
+  {
+    "id": "S2-desktop",
+    "label": "Renvoi du lien depuis la connexion passe par BKS",
+    "ok": true,
+    "proof": "1 demande de renvoi",
+    "kind": "simulé (contrat serveur), navigateur réel"
+  },
+  {
+    "id": "S3-desktop",
+    "label": "Lien de confirmation ouvert dans une session neuve : compte confirmé et connecté",
+    "ok": true,
+    "proof": "URL finale /compte, confirmé=true",
+    "kind": "simulé (Supabase), navigateur réel"
+  },
+  {
+    "id": "S4-desktop",
+    "label": "Lien déjà utilisé : retour à la connexion, aucune session",
+    "ok": true,
+    "proof": "URL /connexion",
+    "kind": "simulé (Supabase), navigateur réel"
+  },
+  {
+    "id": "E-desktop-a",
+    "label": "Aucune erreur JavaScript (inscription et confirmation)",
+    "ok": true,
+    "proof": "aucune",
+    "kind": "réel"
+  },
+  {
+    "id": "P1-desktop",
+    "label": "Mot de passe oublié : e-mail BKS émis, pas d’e-mail Supabase",
+    "ok": true,
+    "proof": "lien de type recovery",
+    "kind": "simulé (contrat serveur), navigateur réel"
+  },
+  {
+    "id": "P2-desktop",
+    "label": "Lien de réinitialisation : écran « Nouveau mot de passe », mot de passe changé",
+    "ok": true,
+    "proof": "mot de passe changé",
+    "kind": "simulé (Supabase), navigateur réel"
+  },
+  {
+    "id": "P3-desktop",
+    "label": "Connexion avec le nouveau mot de passe",
+    "ok": true,
+    "proof": "URL /compte",
+    "kind": "simulé (Supabase), navigateur réel"
+  },
+  {
+    "id": "E-desktop-b",
+    "label": "Aucune erreur JavaScript (récupération)",
+    "ok": true,
+    "proof": "aucune",
+    "kind": "réel"
+  },
+  {
+    "id": "X1-desktop",
+    "label": "Adresse déjà inscrite : pas de second compte, e-mail « vous avez déjà un compte »",
+    "ok": true,
+    "proof": "comptes 1→1",
+    "kind": "simulé (contrat serveur), navigateur réel"
+  },
+  {
+    "id": "A1",
+    "label": "Espace admin : « mot de passe oublié » passe par le même envoi BKS",
+    "ok": true,
+    "proof": "{\"bks_account_mail\":true}",
+    "kind": "simulé (contrat serveur), navigateur réel"
+  }
+]
